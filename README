@@ -1,0 +1,8 @@
+Packages installed:
+- pip install pytest
+- pip install requests
+- pip install allure-pytest
+
+Commands to use:
+-  pytest -m {insert-marker-name} --alluredir=allure-results
+-  allure serve allure-results
